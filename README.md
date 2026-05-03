@@ -54,6 +54,7 @@ Atur pin-nya kayak gini biar nggak konslet:
 ```cpp
 const char* ssid = "NAMA_WIFI_LU";
 const char* password = "PASSWORD_WIFI_LU";
+```
 
 #define BOT_TOKEN "TOKEN_DARI_BOTFATHER"
 #define CHAT_ID "ID_TELE_LU"
